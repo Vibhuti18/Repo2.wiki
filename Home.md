@@ -16,12 +16,7 @@ _**General Notes**_
 
   * With IBM SDK
     ```bash
-    sudo yum install git java-1.8.0-ibm-devel.s390x 
-    ```
-    ##### Set environment variables
-    ```bash
-    export JAVA_HOME=/usr/lib/jvm/java-1.8.0
-    export PATH=$JAVA_HOME/bin:$PATH
+    sudo yum install git java-1_8_0-ibm java-1.8.0-ibm-devel.s390x 
     ```
 	
 * RHEL (7.3, 7.4, 7.5)
@@ -30,21 +25,10 @@ _**General Notes**_
     ```bash
     sudo yum install git java-1_8_0-ibm java-1.8.0-ibm-devel.s390x 
     ```
-    ##### Set environment variables
-    ```bash
-    export JAVA_HOME=/usr/lib/jvm/java-1.8.0-ibm
-    export PATH=$JAVA_HOME/bin:$PATH
-    ```
-
+  
   * With OpenJDK
     ```bash
     sudo yum install git java-1.8.0-openjdk-devel
-    ```
-
-    ##### Set environment variables
-    ```bash
-    export JAVA_HOME=/usr/lib/jvm/java-1.8.0
-    export PATH=$JAVA_HOME/bin:$PATH
     ```
 	
 * SLES 11 SP4
@@ -53,11 +37,6 @@ _**General Notes**_
     ```bash
     sudo zypper install git java-1_8_0-ibm java-1_8_0-ibm-devel
     ```
-    ##### Set environment variables
-    ```bash
-    export JAVA_HOME=/usr/lib64/jvm/java-1.8.0
-    export PATH=$JAVA_HOME/bin:$PATH
-    ```
 	
 * SLES (12 SP2, 12 SP3)
 
@@ -65,21 +44,12 @@ _**General Notes**_
     ```bash
     sudo zypper install git java-1_8_0-ibm java-1_8_0-ibm-devel
     ```
-    ##### Set environment variables
-    ```bash
-    export JAVA_HOME=/usr/lib64/jvm/java-1.8.0-ibm
-    export PATH=$JAVA_HOME/bin:$PATH
-    ```
-
+ 
   * With OpenJDK
     ```bash
     sudo zypper install git java-1_8_0-openjdk-devel
     ```
-    ##### Set environment variables
-    ```bash
-    export JAVA_HOME=/usr/lib64/jvm/java-1.8.0
-    export PATH=$JAVA_HOME/bin:$PATH
-    ```
+	
 * Ubuntu (16.04, 18.04)
 
   * With IBM SDK
@@ -93,23 +63,23 @@ _**General Notes**_
   * With OpenJDK
     ```bash
     sudo apt-get update
-    sudo apt-get git openjdk-8-jdk
+    sudo apt-get install git openjdk-8-jdk
     ```
+	
+#### 1.2) Set the environment variable 
+```bash
+  export JAVA_HOME=/<path to Java>/   
+  export PATH=$JAVA_HOME/bin:$PATH
+```
 
-    ##### Set environment variables
-    ```bash
-    export JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-s390x/
-    export PATH=$JAVA_HOME/bin:$PATH
-    ```
-
-#### 1.2) Download XML Language Server source code
+#### 1.3) Download XML Language Server source code
 ```bash
 cd /<source_root>/
-git clone git@github.com:microclimate-devops/xml-language-server.git
+git clone git://github.com/microclimate-devops/xml-language-server.git
 cd xml-language-server/server/xml-server
 ```
 	
-#### 1.3) Build the package
+#### 1.4) Build the package
 ```bash
 sudo ./mvnw clean package
 ```
