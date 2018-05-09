@@ -55,7 +55,7 @@ _**General Notes**_
   * With IBM SDK
     ```bash
     sudo apt-get update
-    sudo apt-get git
+    sudo apt-get install git
     ```
 
     Download IBM Java 8 sdk binary from [IBM Java 8](https://developer.ibm.com/javasdk/downloads/sdk8/) and follow the instructions as per given in the link. Update JAVA_HOME and PATH accordingly.
@@ -76,11 +76,12 @@ _**General Notes**_
 ```bash
 cd /<source_root>/
 git clone git://github.com/microclimate-devops/xml-language-server.git
-cd xml-language-server/server/xml-server
+cd xml-language-server
 ```
 	
 #### 1.4) Build the package
 ```bash
+cd /<source_root>/xml-language-server/server/xml-server
 sudo ./mvnw clean package
 ```
 
